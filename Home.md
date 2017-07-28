@@ -8,4 +8,7 @@ ToDos.
 - BFS DFS
 - Djikstra
 - Kruskal
+- equals and hashcode
+- permutation and combinatorics
+
 
