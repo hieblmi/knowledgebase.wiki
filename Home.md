@@ -8,6 +8,7 @@ ToDos.
 - BFS DFS v
 - Djikstra
 - Kruskal
+- Binary tree, check binary tree property, balance tree
 - equals and hashcode v
 - permutation and combinatorics
 
