@@ -1,4 +1,4 @@
-Welcome to the knowledgebase wiki!
+Welcome to the my knowledgebase, a personal collection and tracking of algorithms, code challenges, design patterns etc..!
 
 ToDos.
 
