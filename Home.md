@@ -1,8 +1,8 @@
 Welcome to the my knowledgebase, a personal collection and tracking of algorithms, code challenges, design patterns etc..!
 
-ToDos.
-
-- Djikstra
+____
+TODO
+____
 - Kruskal
 - Design Pattern: Observer, Singelton, Builder
 - Designing Objects
@@ -10,6 +10,10 @@ ToDos.
 - Binary tree, check binary tree property, balance tree
 - LRU Cache
 
+____
+DONE
+____
+- Djikstra v
 - Comparable<T> vs. Comparator v
 - Implement an Iterator<T> according to Effective Java v
 - BFS DFS v
