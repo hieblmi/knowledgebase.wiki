@@ -8,6 +8,7 @@ ToDos.
 - Designing Objects
 - Effective Graph representations w/wo edges
 - Binary tree, check binary tree property, balance tree
+- LRU Cache
 
 - Comparable<T> vs. Comparator v
 - Implement an Iterator<T> according to Effective Java v
