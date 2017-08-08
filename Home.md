@@ -9,6 +9,8 @@ ____
 - Effective Graph representations w/wo edges
 - Binary tree, check binary tree property, balance tree
 - LRU Cache
+- Consumer-Producer
+- Create Deadlock
 
 ____
 DONE
